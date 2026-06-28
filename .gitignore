@@ -1,0 +1,74 @@
+# ─── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+.venv_pptx/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# ─── Node / Frontend ──────────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# ─── Ortam değişkenleri (gizli) ───────────────────────────────────────
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# ─── Veritabanı ───────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── ML model dosyaları (GitHub 100 MB limiti) ────────────────────────
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pkl
+
+# ─── Veri seti (görüntü dosyaları — klasör yapısı korunur) ─────────────
+split_dataset/**/*.jpg
+split_dataset/**/*.jpeg
+split_dataset/**/*.png
+raw_dataset/
+
+# ─── IDE / Editör ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── macOS ────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ─── Log / geçici dosyalar ────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ─── Jupyter ──────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── Docker (local override) ──────────────────────────────────────────
+docker-compose.override.yml
